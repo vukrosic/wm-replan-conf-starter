@@ -1,0 +1,12 @@
+runs/ckpt/
+__pycache__/
+*.aux
+*.log
+paper/build/
+
+# LaTeX build files
+*.aux
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz

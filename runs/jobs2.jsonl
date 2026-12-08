@@ -1,0 +1,96 @@
+{"tag": "push-t30-r1-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-t30-r1-k512-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "push-t30-r1-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "push-t30-r2-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "push-t30-r2-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "push-t30-r5-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "push-t30-r5-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "push-t30-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "push-t30-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "push-t30-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "push-t30-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "push-t30-kp-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-t100-r1-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-t100-r1-k512-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "push-t100-r1-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "push-t100-r2-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "push-t100-r2-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "push-t100-r5-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "push-t100-r5-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "push-t100-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "push-t100-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "push-t100-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "push-t100-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "push-t100-kp-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-t300-r1-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-t300-r1-k512-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "push-t300-r1-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "push-t300-r2-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "push-t300-r2-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "push-t300-r5-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "push-t300-r5-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "push-t300-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "push-t300-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "push-t300-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "push-t300-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "push-t300-kp-k256-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-true-r1-k256-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "push-true-r1-k512-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "push-true-r1-k1024-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "push-true-r2-k256-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "push-true-r2-k1024-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "push-true-r5-k256-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "push-true-r5-k1024-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "push-true-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "push-true-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "push-true-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "push-true-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "push-true-kp-k256-e1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t30-r1-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t30-r1-k512-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "wind-t30-r1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t30-r2-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "wind-t30-r2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t30-r5-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "wind-t30-r5-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t30-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t30-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t30-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "wind-t30-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t30-kp-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 30, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t100-r1-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t100-r1-k512-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "wind-t100-r1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t100-r2-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "wind-t100-r2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t100-r5-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "wind-t100-r5-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t100-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t100-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t100-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "wind-t100-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t100-kp-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 100, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t300-r1-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t300-r1-k512-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "wind-t300-r1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t300-r2-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "wind-t300-r2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t300-r5-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "wind-t300-r5-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t300-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "wind-t300-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t300-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "wind-t300-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-t300-kp-k256-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "width": 128, "depth": 3, "steps": 1500, "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-true-r1-k256-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 1, "K": 256, "ep_set": 1}}
+{"tag": "wind-true-r1-k512-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 1, "K": 512, "ep_set": 1}}
+{"tag": "wind-true-r1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-true-r2-k256-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 2, "K": 256, "ep_set": 1}}
+{"tag": "wind-true-r2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-true-r5-k256-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 5, "K": 256, "ep_set": 1}}
+{"tag": "wind-true-r5-k1024-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 5, "K": 1024, "ep_set": 1}}
+{"tag": "wind-true-tau0.1-k256-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 5, "tau": 0.1, "K": 256, "ep_set": 1}}
+{"tag": "wind-true-tau0.1-k1024-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 5, "tau": 0.1, "K": 1024, "ep_set": 1}}
+{"tag": "wind-true-tau0.2-k256-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 5, "tau": 0.2, "K": 256, "ep_set": 1}}
+{"tag": "wind-true-tau0.2-k1024-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 5, "tau": 0.2, "K": 1024, "ep_set": 1}}
+{"tag": "wind-true-kp-k256-e1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "replan": 1, "keep_prev": 1, "K": 256, "ep_set": 1}}
